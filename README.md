@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/kanishka1006/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/kanishka1006/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/kanishka1006/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanishka1006/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/kanishka1006/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kanishka1006/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Enumeration
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kanishka1006/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kanishka1006/Leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/kanishka1006/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanishka1006/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Number Theory
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/kanishka1006/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/kanishka1006/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/kanishka1006/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanishka1006/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kanishka1006/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/kanishka1006/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/kanishka1006/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/kanishka1006/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanishka1006/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Segment Tree
 |  |
 | ------- |
